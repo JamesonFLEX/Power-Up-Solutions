@@ -21,3 +21,9 @@ Find-and-replace `https://jamesonflex.github.io/Power-Up-Solutions/` in `index.h
 - Quote funnel: each completed request is emailed through EmailJS (service_vg0buu1 / template_4okl5ze, sent from Jameson's Gmail to tmcmanuspowerup@gmail.com, Bcc solarjameson@gmail.com). Settings live in the `EMAILJS` constant near the top of the script in `index.html`. Free plan: 200 emails/month.
 - If the email can't be sent, the visitor gets a text-message and call fallback to the Rocklin office, (916) 350-1417 (`LEAD_SMS`).
 - Careers, Dealer and Referral forms still use the text-message handoff.
+
+## Short links (for QR codes, texts, door hangers)
+- `quote/?src=NAME` opens the quote funnel and tags the lead, e.g. `quote/?src=doorhanger-lincoln`. The tag shows as **Lead source** in the lead email and in GA4.
+- `review/` opens Google's "write a review" box for the Power Up Solutions listing.
+- `refer/` opens the Refer a Friend form.
+- Every quote also asks "How did you hear about us?" (optional), with a "Who referred you?" box for referrals.
