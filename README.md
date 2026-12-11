@@ -28,3 +28,6 @@ Find-and-replace `https://jamesonflex.github.io/Power-Up-Solutions/` in `index.h
 - `review/` opens Google's "write a review" box for the Power Up Solutions listing.
 - `refer/` opens the Refer a Friend form.
 - Every quote also asks "How did you hear about us?" (optional), with a "Who referred you?" box for referrals.
+
+## Rep quote sheet
+`quote-sheet/` (not indexed by search engines) builds a one-page quote: the customer's PG&E bill next to the PPA or ownership numbers, year-1 difference, PPA payment by year from the contract escalator, cost per watt with the battery split out, a down-payment check against California's $1,000 / 10% limit, and PG&E's contractor checklist ticked. Print / Save PDF from the page. Inputs stay in the rep's browser only.
