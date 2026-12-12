@@ -38,9 +38,10 @@ header{background:var(--black);color:#fff}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff}
 .logo img{width:46px;height:46px}
 .logo span{font:800 1.02rem/1.02 "Montserrat","Arial Black",sans-serif;text-transform:uppercase}
-.pill{display:inline-flex;align-items:center;justify-content:center;padding:.85em 1.6em;border-radius:999px;border:2px solid currentColor;font-weight:600;text-decoration:none}
+.pill{display:inline-flex;align-items:center;justify-content:center;padding:.95em 1.9em;border-radius:999px;border:2px solid currentColor;font-weight:500;text-decoration:none;white-space:nowrap}
 .pill.solid{background:#000;color:#fff;border-color:#000}
-header .pill{padding:.6em 1.2em;font-size:.92rem}
+header .pill{padding:.6em clamp(.8em,3vw,1.2em);font-size:.92rem}
+@media (max-width:360px){header .pill{padding:.55em .8em;font-size:.875rem}.logo img{width:38px;height:38px}.logo span{font-size:.9rem}}
 .hero{background:var(--black);color:#fff;padding-block:30px 10px}
 .crumbs{font-size:.85rem;color:#bdbdbd}
 .crumbs a{color:#e6e6e6}
@@ -72,10 +73,14 @@ th{width:34%;font-weight:600}
 footer{margin-top:60px;background:#000;color:#e6e6e6;padding-block:36px}
 footer a{color:#fff}
 :focus-visible{outline:3px solid #ffb21e;outline-offset:3px}
+main :focus-visible{outline-color:#000}
+.cta :focus-visible{outline-color:#ffb21e}
+code,kbd,samp,pre{font-variant-numeric:slashed-zero}
+::selection{background:#ffb21e;color:#000}
 </style>
 </head>
 <body>
-<header><div class="nav"><a class="logo" href="../"><img src="../img/logo-white.png" alt="" width="46" height="46"><span>Power Up<br>Solutions</span></a><a class="pill" href="../#quote">Get a Quote</a></div></header>
+<header><div class="nav"><a class="logo" href="../"><img src="../img/logo-white.png" alt="" width="46" height="46"><span>Power Up<br>Solutions</span></a><a class="pill" href="../#quote">Quote me today</a></div></header>
 <section class="hero"><div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Home</a> › Compare solar quotes</nav>
   <h1>How to Compare Solar Quotes in Placer County</h1>
