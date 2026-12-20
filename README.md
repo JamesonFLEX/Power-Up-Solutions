@@ -1,21 +1,22 @@
-# Power Up Solutions — site revamp
+# Power Up Solutions: site revamp
 
 Live: https://jamesonflex.github.io/Power-Up-Solutions/
 
 Static one-page site (no build step). GitHub Pages serves `main` from the repo root.
 
 ## Files
-- `index.html` — whole site (pages switch by `#hash`)
-- `img/` — photos, logo (white/black), icons, `share-preview.jpg` (1200x630 link preview)
-- `favicon.ico`, `apple-touch-icon.png`, `site.webmanifest` — tab / home-screen icons
+- `index.html`: whole site (pages switch by `#hash`)
+- `img/`: photos, logo (white/black), icons, `share-preview.jpg` (1200x630 link preview)
+- `favicon.ico`, `apple-touch-icon.png`, `site.webmanifest`: tab / home-screen icons
 - `robots.txt`, `sitemap.xml`, `llms.txt` (plain-text facts for AI answer engines)
-- `compare-solar-quotes/` — crawlable guide page targeting "how to compare solar quotes" / PG&E checklist searches
+- `services/` and six service pages (`tesla-powerwall-installation/`, `home-battery-backup/`, `residential-solar-installation/`, `solar-system-maintenance/`, `solar-system-expansion/`, `solar-power-purchase-agreement/`)
+- `compare-solar-quotes/`: crawlable guide page targeting "how to compare solar quotes" / PG&E checklist searches
 
 ## Analytics
-GA4 is pre-wired but off. Paste the Measurement ID into `window.GA4_ID=''` in the `<head>` of `index.html` **and** `compare-solar-quotes/index.html`. Events sent: `generate_lead` (quote + other forms), `click_to_call`, `click_to_text`. Mark `generate_lead` and `click_to_call` as key events in GA4.
+GA4 is pre-wired but off. Paste the Measurement ID into `window.GA4_ID=''` in the `<head>` of every page (`grep -rl "GA4_ID=''" --include=index.html .` lists them). Events sent: `generate_lead` (quote + other forms), `click_to_call`, `click_to_text`. Mark `generate_lead` and `click_to_call` as key events in GA4.
 
 ## Moving to a custom domain
-Find-and-replace `https://jamesonflex.github.io/Power-Up-Solutions/` in `index.html`, `robots.txt` and `sitemap.xml` with the new domain, then add a `CNAME` file.
+Find-and-replace `https://jamesonflex.github.io/Power-Up-Solutions/` in every `.html` file, `llms.txt`, `robots.txt` and `sitemap.xml` with the new domain, fix the links in `404.html`, then add a `CNAME` file.
 
 ## Lead routing
 - Quote funnel: each completed request is emailed through EmailJS (service_vg0buu1 / template_4okl5ze, sent from Jameson's Gmail to tmcmanuspowerup@gmail.com, Bcc solarjameson@gmail.com). Settings live in the `EMAILJS` constant near the top of the script in `index.html`. Free plan: 200 emails/month.

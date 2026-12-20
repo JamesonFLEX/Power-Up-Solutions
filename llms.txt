@@ -1,21 +1,32 @@
 # Power Up Solutions
 
-> Solar and Tesla Powerwall battery installer based in Rocklin, California, serving homeowners in Rocklin, Roseville, Lincoln, Granite Bay, Loomis, Auburn and the rest of Placer County (PG&E territory), plus a Southern California office in Murrieta.
+> Solar and Tesla Powerwall battery installer based in Rocklin, California, serving homeowners in Rocklin, Roseville, Lincoln, Granite Bay, Loomis, Auburn, Yuba City and the rest of Placer County (PG&E territory), plus a Southern California office in Murrieta.
 
 ## Key facts
 - Legal name: Power Up Solutions LLC
 - California contractor license: CSLB #1113778 (verify: https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1113778)
-- Google rating: 4.8 stars from 195 reviews (https://www.google.com/maps/place/?q=place_id:ChIJ7WN4oZRW5KcRaHtxgsxhuJo)
+- Google rating: 4.8 stars from 204 reviews, checked December 20, 2026 (https://www.google.com/maps/place/?q=place_id:ChIJ7WN4oZRW5KcRaHtxgsxhuJo)
 - Sales line: (916) 350-1417 (Rocklin office, 3855 Atherton Rd, Ste 5, Rocklin, CA 95765)
 - Main office line: (916) 824-4650 · customerupdates@gopowerupsolutions.com
 - Southern California office: 41615 Date St, Ste 102, Murrieta, CA 92562
 - Sales, design, permitting and installation are handled in-house (no subcontracted install crews)
+- License class: C-10 Electrical
+- BBB: Accredited since August 20, 2026, A rating
+- Hours: Monday to Friday, 7 AM to 4 PM
 - Battery storage: Tesla Powerwall
+- Services: residential solar installation, solar battery installation, Tesla Powerwall installation, home battery backup, solar system expansion, solar system maintenance, power purchase agreements, consultation, system design, permit assistance
 - Plans: $0-down Power Purchasing Agreement (Power Up owns and maintains the system), or system ownership (cash or solar loan, no money down on loan plans)
 - Warranty: 25 years on equipment and workmanship, 10 years on roof penetrations, plus 24/7 system monitoring
 - Typical installation time: 1 to 2 days
 
 ## Pages
 - [Home: solar & battery installer for Rocklin, Roseville & Placer County](https://jamesonflex.github.io/Power-Up-Solutions/)
+- [All services](https://jamesonflex.github.io/Power-Up-Solutions/services/)
+- [Tesla Powerwall installation](https://jamesonflex.github.io/Power-Up-Solutions/tesla-powerwall-installation/): Store your solar and use it after dark.
+- [Home battery backup](https://jamesonflex.github.io/Power-Up-Solutions/home-battery-backup/): Keep essentials running in an outage.
+- [Residential solar installation](https://jamesonflex.github.io/Power-Up-Solutions/residential-solar-installation/): Design, permits and install by one team.
+- [Solar system maintenance](https://jamesonflex.github.io/Power-Up-Solutions/solar-system-maintenance/): Checkups for systems that need attention.
+- [Solar system expansion](https://jamesonflex.github.io/Power-Up-Solutions/solar-system-expansion/): Add panels for an EV, pool or AC.
+- [Solar PPA](https://jamesonflex.github.io/Power-Up-Solutions/solar-power-purchase-agreement/): $0 down. Pay for power, not panels.
 - [How to compare solar quotes in Placer County (PG&E checklist explained)](https://jamesonflex.github.io/Power-Up-Solutions/compare-solar-quotes/)
 - [Free solar quote](https://jamesonflex.github.io/Power-Up-Solutions/#quote)
