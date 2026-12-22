@@ -11,6 +11,7 @@ Static one-page site (no build step). GitHub Pages serves `main` from the repo r
 - `robots.txt`, `sitemap.xml`, `llms.txt` (plain-text facts for AI answer engines)
 - `services/` and six service pages (`tesla-powerwall-installation/`, `home-battery-backup/`, `residential-solar-installation/`, `solar-system-maintenance/`, `solar-system-expansion/`, `solar-power-purchase-agreement/`)
 - `compare-solar-quotes/`: crawlable guide page targeting "how to compare solar quotes" / PG&E checklist searches
+- City pages for AI and local search: `solar-company-placer-county/` (hub), `solar-company-rocklin-ca/`, `solar-company-roseville-ca/`, `solar-company-lincoln-ca/`, `solar-company-granite-bay-ca/`. Each has a short answer, the city's utility and permit rules with official sources, Power Up's checkable facts, FAQ + Service + Breadcrumb schema, and a last-updated date. Re-check the Google rating, Roseville Solar 2.0 rate and permit rules when updating.
 
 ## Analytics
 GA4 is pre-wired but off. Paste the Measurement ID into `window.GA4_ID=''` in the `<head>` of every page (`grep -rl "GA4_ID=''" --include=index.html .` lists them). Events sent: `generate_lead` (quote + other forms), `click_to_call`, `click_to_text`. Mark `generate_lead` and `click_to_call` as key events in GA4.
